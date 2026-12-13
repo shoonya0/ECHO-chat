@@ -2,6 +2,12 @@
 
 Part of [finished work](./README.md). Newest first.
 
+- **#37 part 2 (PRs #151 to #154):** MongoDB runs as a one-node replica set in compose and
+  CI, and the server won't start on a standalone one. Contact, group, join, invite and
+  message writes each commit as a whole (`database.WithTransaction`, chat first, users in
+  ID order); a request A→B and B→A at once no longer leaves both pending. Rollback tests
+  use `testutil.FailCommand` ([decided](../decisions/data-writes.md#mongodb-transactions)).
+  Four code reviews; open items are in that decision. Step 3 followed in PR #155.
 - **#37 part 1 (PR #150):** a pair has one direct chat: `directKey` under a unique index,
   the race loser returns the winner's chat, and a startup backfill keys older chats and
   logs duplicates ([decided](../decisions/data-writes.md#one-direct-chat-per-pair-37)). Contact list

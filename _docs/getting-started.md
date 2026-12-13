@@ -15,8 +15,8 @@ Redis is required: the server exits at startup if it can't connect.
 **1. Get the code**
 
 ```bash
-git clone https://github.com/shoonya0/ECHO.git
-cd ECHO
+git clone https://github.com/shoonya0/ECHO-chat.git
+cd ECHO-chat
 git config core.hooksPath .githooks   # once per clone: turns on the pre-commit checks
 ```
 

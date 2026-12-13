@@ -113,7 +113,7 @@ Each fact has one home; the README links to it rather than repeating it.
 | Terms | [glossary.md](_docs/glossary.md) |
 | Server changes the Android app must follow | [Android/_docs/08_SERVER_CHANGES/](Android/_docs/08_SERVER_CHANGES/README.md) |
 
-Bugs are tracked as [GitHub issues](https://github.com/shoonya0/ECHO/issues).
+Bugs are tracked as [GitHub issues](https://github.com/shoonya0/ECHO-chat/issues).
 
 ## Contributing
 

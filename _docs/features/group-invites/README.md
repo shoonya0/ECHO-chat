@@ -6,7 +6,7 @@ status: active
 # Group invites: docs index
 
 People added to a group are invited (`pending`) and accept or decline before they get the
-group's messages ([#5](https://github.com/shoonya0/ECHO/issues/5), [#17](https://github.com/shoonya0/ECHO/issues/17)).
+group's messages ([#5](https://github.com/shoonya0/ECHO-chat/issues/5), [#17](https://github.com/shoonya0/ECHO-chat/issues/17)).
 Up: [project docs index](../../README.md) · Code: `internal/services/group_invite*.go`, `internal/controller/group_invite*.go`
 
 ## Read in this order (stop when you have enough)
