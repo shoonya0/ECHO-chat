@@ -34,7 +34,7 @@ you need, read that page, and stop when you have your answer.
 | Read the increment log, written by `/close-increment` (turn into a link once it exists) | `status/increments.md` |
 | See how the AI tooling was set up and what's deferred | [ai-harness-setup.md](./ai-harness-setup.md) |
 
-Bugs are tracked as [GitHub issues](https://github.com/shoonya0/ECHO/issues). These docs
+Bugs are tracked as [GitHub issues](https://github.com/shoonya0/ECHO-chat/issues). These docs
 describe what the code does today, bugs included, and point to the issue (for example
 `#23`). They don't describe fixes that haven't happened yet.
 
