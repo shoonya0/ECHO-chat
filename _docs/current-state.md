@@ -14,6 +14,9 @@ and with a link to exactly one feature state.md. Updated by /close-increment and
 - **Feature:** none · #42 closed (PR #170). The app test of 2026-11-20 passed locally and
   found #171 to #173, merged (PRs #174 to #176).
   #5 step 2 waits for the Android invite screen ([group-invites](./features/group-invites/state.md))
+- **Repo renamed (2026-12-13):** GitHub `shoonya0/ECHO` is now `shoonya0/ECHO-chat` (old
+  URLs redirect). The Go module path stays `github.com/shoonya0/ECHO`. Not checked yet:
+  Render still deploys from `shoonya0/ECHO-chat` `main`
 - **#171 to #173 on Render (not checked yet):** a banned login's 403 has `code`; `/login`
   and refused requests get an `HTTP Request` line; a closed socket logs one unregister
 - **#42 readBy on Render (not checked yet):** the startup log shows `Removed readBy from
@@ -138,12 +141,6 @@ Not built yet: editing or deleting messages, and changing chat settings. The ful
 - **#37 step 3 (PR #155):** read receipts and reactions run on the request's context, and a
   failed chat read receipt answers `READ_FAILED` without telling the chat
   ([decided](./decisions/data-writes.md#mongodb-transactions)).
-- **#37 part 2 (PRs #151 to #154):** MongoDB runs as a one-node replica set in compose and
-  CI, and the server won't start on a standalone one. Contact, group, join, invite and
-  message writes each commit as a whole (`database.WithTransaction`, chat first, users in
-  ID order); a request A→B and B→A at once no longer leaves both pending. Rollback tests
-  use `testutil.FailCommand` ([decided](./decisions/data-writes.md#mongodb-transactions)).
-  Four code reviews; open items are in that decision. Step 3 followed in PR #155.
 
 Older work: [finished-work/](./finished-work/README.md).
 
